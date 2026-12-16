@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+firmware/ota.ini
+.DS_Store
+__pycache__/

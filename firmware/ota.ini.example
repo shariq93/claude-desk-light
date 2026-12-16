@@ -1,0 +1,5 @@
+; Copy to ota.ini (kept out of git) and put a long random key in it, for example from:
+;   python3 -c "import secrets; print(secrets.token_hex(16))"
+; The key is built into the firmware; tools/ota.sh sends it with each Wi-Fi update.
+[ota]
+key = put-your-own-random-key-here
