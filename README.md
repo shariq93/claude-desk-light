@@ -79,6 +79,11 @@ Try it by hand:
 curl -H 'Content-Type: application/json' -d '{"session":"t1","project":"demo","state":"need","detail":"Allow Bash: npm test"}' http://desklight.local/event
 ```
 
+Or play the whole show (every state, two sessions, about 70 s), handy for showing it to someone:
+```bash
+python3 mac/demo.py            # or: python3 mac/demo.py 192.168.1.50
+```
+
 ## Sound
 A soft blip when Claude starts, a rising two-note call when it needs you, a falling chime when done.
 Levels are in `playSound()` in `firmware/src/main.cpp`. Turn sound off from the hold menu.
